@@ -1,9 +1,9 @@
 cask "librefastbootfirmwareflasher" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "3.7.2"
-  sha256 arm:   "5d0f3cc5199ca8066d5a9d56c4bfd855abe4bfdf0adc5c9e4afb8a4345a7c4a6",
-         intel: "9fce716f5d3221fd1b7ed285d4e926683111a30ee105c50a5ee0a2b52eeffd97"
+  version "3.7.3"
+  sha256 arm:   "2e80ca1b4f16cf4ead273ccfe4f7f65e50b3e4004fcb37ac1dd2faa39dedf0f3",
+         intel: "3c0ad2bcd0664bf91c9f4ab9431a04f892ce66f562b9ada9bdbd4ce5e6182e5a"
 
   url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v#{version}/lfff-gui-macos-#{arch}.tar.gz"
   name "Libre Fastboot Firmware Flasher"
