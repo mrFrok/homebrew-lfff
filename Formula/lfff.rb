@@ -1,30 +1,30 @@
 class Lfff < Formula
   desc "Free, open-source firmware flasher for Android A/B devices via fastboot"
   homepage "https://github.com/mrFrok/LibreFastbootFirmwareFlasher"
-  version "3.7.4"
+  version "3.7.5"
 
-  url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.4/lfff-macos-aarch64.tar.gz"
-  sha256 "d8764decc12a61e8876877e9c603f1dcefba42cb240c34ca2bc8399e9d9a3236"
+  url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.5/lfff-macos-aarch64.tar.gz"
+  sha256 "bdff34ffb0176d9bac510f3ead6a9c978b2770abe433888947bcfe1833fce11c"
 
   resource "cli" do
     on_macos do
       on_arm do
-        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.4/lfff-macos-aarch64.tar.gz"
-        sha256 "d8764decc12a61e8876877e9c603f1dcefba42cb240c34ca2bc8399e9d9a3236"
+        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.5/lfff-macos-aarch64.tar.gz"
+        sha256 "bdff34ffb0176d9bac510f3ead6a9c978b2770abe433888947bcfe1833fce11c"
       end
       on_intel do
-        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.4/lfff-macos-x86_64.tar.gz"
-        sha256 "c04f418e24d4622401d002dd27c35449afa8cd5bfb0614be9ff0636f315035fe"
+        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.5/lfff-macos-x86_64.tar.gz"
+        sha256 "e9924de14dd5e50ad7c4ed63e11e19edea30b4ab3fb3b2606f5995e03566c6b4"
       end
     end
     on_linux do
       on_arm do
-        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.4/lfff-linux-aarch64.tar.gz"
-        sha256 "bf810ae6193aaa7ce879ba0f9f3bc866114389b1f8effdbfb322932d8305d11d"
+        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.5/lfff-linux-aarch64.tar.gz"
+        sha256 "80129ee95cbc2087bfff5794fe884e29565db5b2ffedb79c93621d68acbb4d2b"
       end
       on_intel do
-        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.4/lfff-linux-x86_64.tar.gz"
-        sha256 "c335134b02e4bd5ae113f01871237125be933d0442e3ade3ade1a95db8b7ad4b"
+        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.5/lfff-linux-x86_64.tar.gz"
+        sha256 "631ebcb65f442873af18a51f1afa4ec557894b46d3f916830586f42f681338d8"
       end
     end
   end
@@ -32,22 +32,22 @@ class Lfff < Formula
   resource "gui" do
     on_macos do
       on_arm do
-        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.4/lfff-gui-macos-aarch64.tar.gz"
-        sha256 "2264c3fd66e370f52b297b417021da64fe01afb00be6e51b18a8ed200df2ad6f"
+        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.5/lfff-gui-macos-aarch64.tar.gz"
+        sha256 "31acb49c26477789571223db90a8fa6cc03cb8eebd7b601026d4a3c0a502ebac"
       end
       on_intel do
-        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.4/lfff-gui-macos-x86_64.tar.gz"
-        sha256 "5d790162db40b71d37a45d19ac8a95d41e2ca98e1a2c3634c059595110761c19"
+        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.5/lfff-gui-macos-x86_64.tar.gz"
+        sha256 "90cefb8954b0318cf198ffb71dbd9e43ca6eee5e1563cf9a94bd2c36ffe72368"
       end
     end
     on_linux do
       on_arm do
-        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.4/lfff-gui-linux-aarch64.tar.gz"
-        sha256 "39422a6a33f203cde2e85936638c274158938b623c4602db02397ea7c428b289"
+        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.5/lfff-gui-linux-aarch64.tar.gz"
+        sha256 "1e901b9883af843df368afe8a8b79ba0539c3217424446c924848b39ed5d9abf"
       end
       on_intel do
-        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.4/lfff-gui-linux-x86_64.tar.gz"
-        sha256 "c1218b1a2f95db998dd7260022329aa920912150321b66f8443fb9788339245f"
+        url "https://github.com/mrFrok/LibreFastbootFirmwareFlasher/releases/download/v3.7.5/lfff-gui-linux-x86_64.tar.gz"
+        sha256 "74c24eb39fd7b78cddcf4fbd539ced162e16b6d888863d6f0c326574567eec23"
       end
     end
   end
